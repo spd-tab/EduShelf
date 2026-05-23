@@ -1,0 +1,27 @@
+# ── Node / Frontend ──────────────────────────────
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+frontend/.env.production
+
+# ── PHP Uploads (user files – never commit) ───────
+api/uploads/*.pdf
+api/uploads/*.PDF
+# Keep the uploads folder itself (README stays)
+!api/uploads/README.md
+
+# ── Sensitive / temp helper scripts ───────────────
+setup.php
+fix_admin.php
+cleanup_branches.php
+
+# ── OS / Editor ───────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# ── Logs ─────────────────────────────────────────
+*.log
